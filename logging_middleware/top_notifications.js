@@ -35,8 +35,8 @@ function scoreNotification(item) {
   const type = item?.Type;
   const weight = WEIGHTS[type] || 0;
   const timeStamp = parseTimestamp(item?.Timestamp || '');
-  const tsMs = timeStamp ? timeStamp.getTime() : 0;
-  const score = weight + tsMs;
+  const time = timeStamp ? timeStamp.getTime() : 0;
+  const score = weight + time;
   return score;
 }
 

@@ -9,19 +9,7 @@ Approach :
 
 
 
+Stage 2 
 
-
-
-
-
-
-
-
-
-Postman testing steps
-1. Create a new GET request in Postman.
-2. URL: http://4.224.186.213/evaluation-service/notifications
-3. Under Headers add: Key: x-api-key  Value: <your key>
-4. Send the request. You should receive a JSON response with `notifications` array.
-5. Use the same header and body if you re-create requests shown in UI debugging. The script uses the same header.
+  The main objective of the stage 2 is to build a ui. a sample data is provided ands the ui is generated wityh the use of the 5 sample data.
 
