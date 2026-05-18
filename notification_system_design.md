@@ -1,4 +1,4 @@
-Stage 1 : * 1e12
+Stage 1 : 
 The main objective of the stage 1 is to dispaly the most important 10 notifications sent from placement or result or event commitee.
 
 Approach :
